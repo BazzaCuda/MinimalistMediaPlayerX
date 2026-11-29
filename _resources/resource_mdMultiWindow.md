@@ -45,7 +45,7 @@ _In the original incarnation of **MMP** is was 9 windows, hence the [9] key_
 
 - **MMP** will arrange them in a 2 x 2 grid, properly sized to respect the [Aspect Ratio](Aspect_Ratio) of each video
 - if you try to auto-arrange more than four **MMP** windows
-    - **MMP** will display them in a single row across the desktop
+    - **MMP** will display them in a single row across the main monitor
     - you can then arrange and resize them as you want
 
 **Controlling Multiple Videos - Universal Controls**
@@ -95,7 +95,7 @@ The following commands are always sent to all **MMP** windows, regardless of whe
 | Control | Action |
 | ------ | ------ |
 | Ctrl-**[0]** | close all **MMP** windows |
-| Ctrl-**[9]** | auto-arrange all **MMP** windows on the desktop |
+| Ctrl-**[9]** | auto-arrange all **MMP** windows on the main monitor |
 
 If your keyboard doesn't have a **[NUMLOCK]** key:
 | Control | Action |

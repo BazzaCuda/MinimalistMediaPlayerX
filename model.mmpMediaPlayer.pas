@@ -253,6 +253,8 @@ begin
                                           FNotifier.notifySubscribers(mmp.cmd(evMPDuration, mpvDuration(mpv)));
                                           FNotifier.notifySubscribers(mmp.cmd(evMPPosition, 0)); end;end;
 
+  // mpvSeek(mpv, mpvDuration(mpv) - 5); // EXPERIMENTAL TEMPORARY
+
   case FMediaType of mtAudio, mtImage: mmp.cmd(evVMResizeWindow); end; // for mtImage, do it in onTickTimer
 
   var vNotice     := newNotice;

@@ -72,7 +72,7 @@ You can return to the **Image & Thumbnail Browser** or launch it at any time<br 
 | ------ | ------ |
 | **[G]** | [G]reater window size |
 | Ctrl-**[G]** | un[G]reater window size |
-| **[H]** | Center window [H]orizontally and Vertically and re-activate _Auto_Center_ |
+| **[H]** | Center window [H]orizontally and Vertically and re-activate [Auto-Center](Auto-Center)|
 | left click and hold | drag window around the desktop |
 
 **Browsing Folders of Images**
@@ -114,7 +114,7 @@ _**Folders which don't contain any images will be skipped until MMP finds a fold
 
 | Control | Action |
 | ------ | ------ |
-| **[T]** | show a page of thumbnails starting with the current image |
+| **[T]** | show a page of thumbnails starting with the current image or return from the thumbnails back to the current image |
 |**Shift [&uarr;]**&nbsp;up&nbsp;arrow| increase the size of the thumbnails |
 |**Shift&nbsp;[&darr;]**&nbsp;down&nbsp;arrow| decrease the size of the thumbnails |
 | **[M]** | resize the window to show the maximum of **rows** which fit your screen |
